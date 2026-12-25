@@ -1,8 +1,21 @@
+![Machine Learning course cover: 103 points split by an SVM boundary](images/cover.png)
+
 # 🤖 Machine Learning: Zero to Advanced (Day-wise)
 
 A complete **day-by-day** Machine Learning course. You start with **NumPy and the maths behind ML**, go through **every classical algorithm** (built from scratch *and* with scikit-learn), then move on to ensembles, unsupervised learning, NLP, time series, recommenders, **deep learning with PyTorch**, transformers and MLOps.
 
 **103 days · 309 runnable code files**
+
+## 🖼️ What you will make
+
+These graphs come straight from the programs in this course. Click one to open its lesson.
+
+| | | |
+|:---:|:---:|:---:|
+| [<img src="images/gradient-descent.png" width="260" alt="Gradient descent on the MSE bowl">](Day-035-Gradient-Descent-for-Linear-Regression-From-Scratch/README.md) | [<img src="images/digit-confusion-matrix.png" width="260" alt="Which digits get confused">](Day-042-Classification-Metrics-Confusion-Matrix-Precision-Recall-and-F1/README.md) | [<img src="images/regression-tree.png" width="260" alt="A regression tree in steps">](Day-049-Decision-Trees-Pruning-Regression-Trees-and-Visualization/README.md) |
+| **Day 035**: Gradient descent on the MSE bowl | **Day 042**: Which digits get confused | **Day 049**: A regression tree in steps |
+| [<img src="images/early-stopping.png" width="260" alt="When to stop training">](Day-011-Data-Visualization-with-Matplotlib/README.md) | [<img src="images/city-dendrogram.png" width="260" alt="Indian cities, clustered">](Day-063-Hierarchical-Clustering/README.md) | [<img src="images/tsne-digits.png" width="260" alt="Handwritten digits in 2-D with t-SNE">](Day-067-t-SNE-UMAP-and-Manifold-Learning/README.md) |
+| **Day 011**: When to stop training | **Day 063**: Indian cities, clustered | **Day 067**: Handwritten digits in 2-D with t-SNE |
 
 Every day folder has:
 
@@ -46,7 +59,9 @@ Every day folder has:
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110)
+**Prasanna Kumar Pandey**, NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
+
+More from me: [Python](https://github.com/prasanna6110/Python-Zero-to-Advanced) · [MATLAB](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) · [SQL](https://github.com/prasanna6110/SQL-Zero-to-Advanced) · [C](https://github.com/prasanna6110/C-Programming-Zero-to-Advanced) · [C++](https://github.com/prasanna6110/CPP-Zero-to-Advanced) · [Java](https://github.com/prasanna6110/Java-Zero-to-Advanced) · [DSA with Java](https://github.com/prasanna6110/DSA-with-Java) · [AgentML Studio](https://github.com/prasanna6110/AgentML-Studio)
 
 If this course helps you, please ⭐ star the repo and share it!
 

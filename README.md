@@ -1,5 +1,3 @@
-![Machine Learning course banner](images/banner.png)
-
 # 🤖 Machine Learning: Zero to Advanced (Day-wise)
 
 A complete **day-by-day** Machine Learning course. You start with **NumPy and the maths behind ML**, go through **every classical algorithm** (built from scratch *and* with scikit-learn), then move on to ensembles, unsupervised learning, NLP, time series, recommenders, **deep learning with PyTorch**, transformers and MLOps.
@@ -15,7 +13,7 @@ Every day folder has:
 
 ## 🗺️ How to follow this course
 
-1. You should know basic Python first. If you don't, start with [Python-Zero-to-Ultra-Advanced](https://github.com/prasanna6110/Python-Zero-to-Ultra-Advanced).
+1. You should know basic Python first. If you don't, start with [Python-Zero-to-Advanced](https://github.com/prasanna6110/Python-Zero-to-Advanced).
 2. Set up the environment once:
    ```bash
    git clone https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced.git
@@ -33,8 +31,6 @@ Every day folder has:
 5. The examples use **built-in or generated datasets**, so they work offline. Plots open in a window; close the window to continue.
 
 ## 🎯 Phases
-
-![How the days are spread across topics](images/roadmap.png)
 
 | Phase | What you learn |
 |-------|----------------|
